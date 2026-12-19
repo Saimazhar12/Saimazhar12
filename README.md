@@ -2,7 +2,7 @@
 
 **AI/ML Engineer | Generative AI | Machine Learning | Deep Learning | Computer Vision**
 
-I am a Computer Science graduate focused on building practical AI-powered applications across Machine Learning, Deep Learning, Computer Vision, Generative AI, LLMs, Retrieval-Augmented Generation (RAG), and Agentic RAG.
+I am a Computer Science graduate focused on building practical AI-powered applications across Machine Learning, Deep Learning, Computer Vision, Generative AI, LLMs, Retrieval Augmented Generation (RAG) and Agentic RAG.
 
 ## 🚀 What I'm Working On
 
