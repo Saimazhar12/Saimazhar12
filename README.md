@@ -8,7 +8,7 @@ I am a Computer Science graduate focused on building practical AI-powered applic
 
 * Building and deploying Machine Learning & Deep Learning models.
 * Developing Generative AI applications using LLMs and RAG.
-* Developing RAG applications with embeddings, document chunking, retrieval, and citation-backed responses.
+* Developing RAG applications with embeddings, document chunking, retrieval, and citation backed responses.
 * Building Agentic RAG applications with LangGraph, Groq, Pinecone, HuggingFace embeddings and Tavily web search.
 * Designing multi-step RAG workflows that route queries, retrieve documents, grade the evidence, rewrite queries and fall back to web search so answers stay grounded in sources.
 * Creating AI-powered applications with FastAPI and Flask.
@@ -36,4 +36,4 @@ I am a Computer Science graduate focused on building practical AI-powered applic
 
 ## 🤝 Let's Connect
 
-I am always excited to build real-world AI solutions, collaborate on interesting projects, learn new technologies, and grow as an AI/ML Engineer. Feel free to connect and work together!
+I am always excited to build real world AI solutions, collaborate on interesting projects, learn new technologies, and grow as an AI/ML Engineer. Feel free to connect and work together!
