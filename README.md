@@ -27,12 +27,12 @@ I am a Computer Science graduate focused on building practical AI-powered applic
 ## 🌱 Currently Exploring
 
 * Large Language Models (LLMs) and Generative AI
-* Retrieval-Augmented Generation (RAG) and vector databases
+* Retrieval Augmented Generation (RAG) and vector databases
 * Agentic RAG and multi-step LLM workflows with LangGraph
 * AI chatbot and intelligent assistant systems
 * AI application development and deployment
 * Advanced Machine Learning and Deep Learning
-* Full-stack AI-powered applications
+* Full-Stack AI-Powered Applications
 
 ## 🤝 Let's Connect
 
